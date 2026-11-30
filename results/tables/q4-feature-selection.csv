@@ -1,0 +1,5 @@
+k,method,auc
+5,fold_pipeline,0.50009259
+5,global_selection_leaky,0.74293210
+20,fold_pipeline,0.49641975
+20,global_selection_leaky,0.84404321
